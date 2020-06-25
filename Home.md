@@ -1,3 +1,5 @@
+hackerone https://hackerone.com/juno_hacker
+
 This library aids one in handling money and different currencies.
 
 # Features
